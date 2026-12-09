@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Our 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,400&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <main class="stage" id="stage">
+    <!-- Intro / tap-to-start (needed so the browser allows music) -->
+    <section class="intro" id="intro">
+      <p class="eyebrow">made for</p>
+      <h1 id="introName"></h1>
+      <p class="year">2026 <span>wrapped</span></p>
+      <button id="startBtn" class="btn">Open our year ♥</button>
+      <p class="hint">turn your sound on 🎧</p>
+    </section>
+
+    <!-- Story player -->
+    <section class="story hidden" id="story">
+      <div class="bars" id="bars"></div>
+      <button class="mute" id="muteBtn" aria-label="Toggle music" aria-pressed="false">♪</button>
+      <div class="slides" id="slides"></div>
+    </section>
+
+    <!-- Shown only when the browser blocks audio -->
+    <button class="sound-hint hidden" id="soundHint" type="button">Tap to enable sound</button>
+  </main>
+
+  <audio id="music" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>

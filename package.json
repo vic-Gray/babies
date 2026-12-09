@@ -1,0 +1,8 @@
+{
+  "name": "our-2026-wrapped",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "dev:python": "python3 -m http.server 3000"
+  }
+}
